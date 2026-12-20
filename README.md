@@ -60,7 +60,7 @@ Source: Superstore Sales Dataset ([Kaggle](https://www.kaggle.com/datasets/vivek
 
 ## Key Findings
 
-- Total Sales: **2.28M**
+- Total Sales: **2.30M**
 - Total Profit: **282.9K**
 - Total Orders: **4931**
 - Total Unit Sold: **36.7K**
