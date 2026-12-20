@@ -117,7 +117,7 @@ Source: Superstore Sales Dataset ([Kaggle](https://www.kaggle.com/datasets/vivek
 - screenshots/
 - sql/
 
-## Author
+## Analyst
 Prithwish Pal
 
 ## Disclaimer
