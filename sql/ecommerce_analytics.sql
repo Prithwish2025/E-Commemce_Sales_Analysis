@@ -4,8 +4,8 @@ USE ecommerce_analytics;
 
 -- 1.OVERALL PERFORMANCE
 SELECT 
-	SUM(sales) AS total_sales,
-	SUM(profit) AS total_profit,
+	ROUND(SUM(sales)) AS total_sales,
+	ROUND(SUM(profit)) AS total_profit,
 	COUNT(DISTINCT order_id) AS total_orders,
 	SUM(quantity) AS unit_sold,
 	AVG(`profit_margin(%)`) AS profit_margin
