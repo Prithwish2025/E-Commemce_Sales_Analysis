@@ -117,6 +117,11 @@ Source: Superstore Sales Dataset ([Kaggle](https://www.kaggle.com/datasets/vivek
 - screenshots/
 - sql/
 
+## Project Setup
+
+For installation instructions and environment
+configuration, check the [SETUP Guide](SETUP.md).
+
 ## Analyst
 Prithwish Pal
 
