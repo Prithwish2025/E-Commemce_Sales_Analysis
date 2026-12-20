@@ -61,10 +61,10 @@ Source: Superstore Sales Dataset ([Kaggle](https://www.kaggle.com/datasets/vivek
 ## Key Findings
 
 - Total Sales: **2.30M**
-- Total Profit: **282.9K**
+- Total Profit: **286.40K**
 - Total Orders: **4931**
 - Total Unit Sold: **36.7K**
-- Average Profit Margin: **12.07%**
+- Average Profit Margin: **12.03%**
 - Most used shipping mode: **Standard Class**
 - Least used shipping mode: **Same Day**
 
